@@ -76,11 +76,7 @@ Pour que l’asservissement continue à s’effectuer, on réimplémente une fon
        Encoder_2.setPosPid(1.8,0,1.2);
        Encoder_2.setSpeedPid(0.18,0,0);
     }
-    
-    void loop(){
-       _loop();
-    }
-    
+
     void _delay(float seconds){
        long endTime = millis() + seconds * 1000;
        while(millis() < endTime)_loop();
@@ -95,6 +91,8 @@ Pour que l’asservissement continue à s’effectuer, on réimplémente une fon
 Example de programme : avancer 1s et s'arrêter 1s.
 
     void loop() {
+        _loop();
+
         Encoder_1.runSpeed(100);
         Encoder_2.runSpeed(-100);
         _delay(1);
