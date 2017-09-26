@@ -99,7 +99,7 @@ void _loop(){
 }
 ```
 
-Example de programme : avancer 1s et s'arrêter 1s.
+Exemple de programme : avancer 1s et s'arrêter 1s.
 
 ```Arduino
 void loop() {
