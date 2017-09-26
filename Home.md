@@ -1,4 +1,4 @@
-# Wiki d'utilisation des robots mBlock (classique et ranger) sous Arduino (LabFab)
+# Wiki d'utilisation des robots mBlock (mBot et Ranger) sous Arduino (LabFab)
 
 Ce wiki contient les infos pour utiliser les robots makeBlock sous Arduino.
 - [Utilisation du robot mBot "basique"](robot-mBot)
