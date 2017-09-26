@@ -1,5 +1,7 @@
 # Utilisation du robot mBot
 
+![mBot](http://learn.makeblock.com/en/wp-content/themes/makeblock/images/robot/01-mbot.jpg)
+
 Inclure la bibliothèque suivante:
 
     #include "MeMCore.h
