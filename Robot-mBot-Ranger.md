@@ -1,5 +1,7 @@
 # Utilisation du mBot ranger
 
+![mBot Ranger](http://learn.makeblock.com/en/wp-content/themes/makeblock/images/robot/Land_Raider5-450x300.jpg)
+
 La carte embarqué est la Auriga, on commence donc par
 
     #include "MeAuriga.h"
@@ -8,7 +10,7 @@ La carte embarqué est la Auriga, on commence donc par
 La gestion des moteurs est différente avec le mBot Ranger. Celui ci est équipé de moteurs avec encodeurs. Les encodeurs permettent de mesurer la rotation des des roues. Ils permettent aussi l’asservissement des roues en vitesse ou en position.
 L’asservissement permet de s’assurer de rotation définie des roues, malgré les différentes perturbations : niveau de batterie, pente, frottements…
 
-### utilisation directe des moteurs (commande en tension)	:
+### utilisation directe des moteurs (commande en tension) :
 Il est possible de commander directement la valeur de PWM envoyée aux moteurs, comme avec les robots mBot. 
 
 On declare le moteur: 
