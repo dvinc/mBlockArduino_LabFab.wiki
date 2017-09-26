@@ -49,6 +49,7 @@ Pour que l’asservissement continue à s’effectuer, on réimplémente une fon
 MeEncoderOnBoard Encoder_1(SLOT1);
 MeEncoderOnBoard Encoder_2(SLOT2);
 
+// Routine d'interruption encodeur moteur 1
 void isr_process_encoder1(void)
 {
    if(digitalRead(Encoder_1.getPortB()) == 0){
@@ -58,6 +59,7 @@ void isr_process_encoder1(void)
    }
 }
 
+// Routine d'interruption encodeur moteur 2
 void isr_process_encoder2(void)
 {
    if(digitalRead(Encoder_2.getPortB()) == 0){
@@ -76,11 +78,13 @@ void setup(){
    TCCR1B = _BV(CS11) | _BV(WGM12);
    TCCR2A = _BV(WGM21) | _BV(WGM20);
    TCCR2B = _BV(CS21);
+   // Setup encodeur moteur1
    attachInterrupt(Encoder_1.getIntNum(), isr_process_encoder1, RISING);
    Encoder_1.setPulse(9);
    Encoder_1.setRatio(39.267);
    Encoder_1.setPosPid(1.8,0,1.2);
    Encoder_1.setSpeedPid(0.18,0,0);
+   // Setup encodeur moteur2
    attachInterrupt(Encoder_2.getIntNum(), isr_process_encoder2, RISING);
    Encoder_2.setPulse(9);
    Encoder_2.setRatio(39.267);
