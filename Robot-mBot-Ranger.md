@@ -8,10 +8,18 @@ La carte embarqué est la Auriga, on commence donc par
 La gestion des moteurs est différente avec le mBot Ranger. Celui ci est équipé de moteurs avec encodeurs. Les encodeurs permettent de mesurer la rotation des des roues. Ils permettent aussi l’asservissement des roues en vitesse ou en position.
 L’asservissement permet de s’assurer de rotation définie des roues, malgré les différentes perturbations : niveau de batterie, pente, frottements…
 
-- utilisation directe des moteurs (commande en tension)	:
-Il est possible de commander directement la valeur de PWM envoyée aux moteurs, comme avec les robots mBot. La commande est setMotorPwm(valeur)
+### utilisation directe des moteurs (commande en tension)	:
+Il est possible de commander directement la valeur de PWM envoyée aux moteurs, comme avec les robots mBot. 
 
-- utilisation des moteurs avec asservissement
+On declare le moteur: 
+
+    MeEncoderOnBoard Encoder_1(SLOT1);
+
+La commande pour définir la valeur de PWM du moteur est:
+
+    Encodeur_1.setMotorPwm(valeur);
+
+### utilisation des moteurs avec asservissement
 
 L’asservissement permet de commander le moteur pour une vitesse de rotation précise (asservissement en vitesse), ou pour effectuer un nombre de tours précis (asservissement en position). La mise en place est un peu pus complexe.
 
