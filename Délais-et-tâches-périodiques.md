@@ -51,12 +51,12 @@ void loop() {
       // code de la tâche 1, qui s'execute toutes les 100 ms
    }
 
-   if (millis() - last_task1 > 1000) {
+   if (millis() - last_task2 > 1000) {
       last_task2 = millis();
       // code de la tâche 2, qui s'execute toutes secondes
    }
 
-   if (millis() - last_task1 > 5000) {
+   if (millis() - last_task3 > 5000) {
       last_task3 = millis();
       // code de la tâche 3, qui s'execute toutes 5 secondes
    }
