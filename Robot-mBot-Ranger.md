@@ -1,6 +1,22 @@
 # Utilisation du mBot ranger
 
+## Caractéristiques du robot
+
 ![mBot Ranger](http://learn.makeblock.com/en/wp-content/themes/makeblock/images/robot/Land_Raider5-450x300.jpg)
+
+- Main Control Board : Arduino Mega 2560, 256KB flash memory, 8KG SRAM, 4KB EEPROM
+- Sensor : 
+    - 2 x Light sensor
+    - 1 x Sound sensor
+    - 1 x Gyroscope
+    - 1 x Temperature sensor
+    - 1 x Ultrasonic sensor
+    - 1 x Line follower
+- Speaker : 1 x Buzzer
+- Battery : 6 x AA battery
+- Motor : 2 x 400 RPM Encoder Motor
+
+## Bibliothèque Arduino
 
 La carte embarqué est la Auriga, on commence donc par
 
