@@ -36,9 +36,9 @@ L’asservissement utilise :
 Il faut donc s’assurer que ces deux fonctions sont toujours actives dans le programme Arduino que l’on écrit.
 Pour gérer le décompte des impulsions, on utilise les interruptions (petites fonctions déclenchées sur un événement tel que le changement d’état d’une entrée). On écrit donc un « gestionnaire d’interruption » pour chacun des encodeurs, et on le connecte à l’interruption correspondante dans le setup().
 
-Le régulateur PID compare régulièrement la vitesse / position réelle de la roue et la valeur demandée (consigne). Il en déduit alors la valeur de PWM à appliquer au moteur. Ce calcul doit se faire très régulièrement, et est déclenché par la fonction encoder.loop(). Il est logique de l’appeler dans la fonction loop(), cependant, si la boucle utilise des délais, l’asservissement ne sera pas mis à jour pendant le temps d’attente. Ceci peut poser des problèmes d’asservissement erratique lors de délais (le moteur reste bloqué à le même vitesse le temps du délai).
+Le régulateur PID compare régulièrement la vitesse / position réelle de la roue et la valeur demandée (consigne). Il en déduit alors la valeur de PWM à appliquer au moteur. Ce calcul doit se faire très régulièrement, et est déclenché par la fonction `encoder.loop()`. Il est logique de l’appeler dans la fonction `loop()`, cependant, si la boucle utilise des délais, l’asservissement ne sera pas mis à jour pendant le temps d’attente. Ceci peut poser des problèmes d’asservissement erratique lors de délais (le moteur reste bloqué à le même vitesse le temps du délai).
 
-Pour que l’asservissement continue à s’effectuer, on réimplémente une fonction _delay(), qui appelle la fonction _loop() tout le temps de l’attente. _loop() est également appelée depuis la boucle principale (loop()). On placera dans _loop() toutes les fonctions devant être appelée continuellement, donc ici encoder.loop()
+Pour que l’asservissement continue à s’effectuer, on réimplémente une fonction `_delay()`, qui appelle la fonction `_loop()` tout le temps de l’attente. `_loop()` est également appelée depuis la boucle principale (`loop()`). On placera dans `_loop()` toutes les fonctions devant être appelée continuellement, donc ici `encoder.loop()`.
 
 ### Utilisation
 
@@ -92,9 +92,9 @@ void setup(){
    Encoder_2.setSpeedPid(0.18,0,0);
 }
 
-void _delay(float seconds){
-   long endTime = millis() + seconds * 1000;
-   while(millis() < endTime)_loop();
+void _delay(unsigned int milliseconds){
+   unsigned long startTime = millis();
+   while(millis() - startTime < milliseconds) _loop();
 }
     
 void _loop(){
@@ -111,9 +111,9 @@ void loop() {
 
    Encoder_1.runSpeed(100);
    Encoder_2.runSpeed(-100);
-   _delay(1);
+   _delay(1000);
    Encoder_1.runSpeed(0);
    Encoder_2.runSpeed(0);
-   _delay(1);
+   _delay(1000);
 }
 ```
