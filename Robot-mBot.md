@@ -1,5 +1,10 @@
 # Utilisation du robot mBot
 
+Le mBot possède les caractéristiques suivantes :
+- Entrées : capteur de luminosité, bouton, récepteur IR, module télémètre ultrasons, module suivi de ligne
+- Sorties : buzzer, LED RGB, transmetteur IR, deux moteurs, ports
+- Microcontrôleur basé sur Arduino Uno
+
 ![mBot](http://learn.makeblock.com/en/wp-content/themes/makeblock/images/robot/01-mbot.jpg)
 
 Inclure la bibliothèque suivante:
@@ -36,10 +41,23 @@ Mesurer une distance en centimètres, et stocker le résultat dans la variable `
 ## Capteurs de suivi de ligne
 
 Déclarer le capteur infrarouge (ici, connecté sur le port numéro 3):
-
-    MeLineFollower line(PORT_3);
-
-On peut dans le programme demander si chaque coté du capteur détecte blanc ou noir:
-
-    bool lineWhite1 = line.readSensor1(); 
-    bool lineWhite2 = line.readSensor2(); 
+```
+MeLineFollower lineFinder(PORT_3);
+```
+On peut dans le programme demander si chaque coté du capteur détecte blanc ou noir :
+``` Arduino
+bool lineWhite1 = lineFinder.readSensor1(); 
+bool lineWhite2 = lineFinder.readSensor2(); 
+```
+On peut également lire simultanément l'état des deux cotés :
+``` Arduino
+int sensorState = lineFinder.readSensors();
+switch(sensorState)
+{
+    case S1_IN_S2_IN: Serial.print("Deux capteurs sur la ligne"); break;
+    case S1_IN_S2_OUT: Serial.print("Capteur 2 hors de la ligne"); break;
+    case S1_OUT_S2_IN: Serial.print("Capteur 1 hors de la ligne"); break;
+    case S1_OUT_S2_OUT: Serial.print("Deux capteurs hors de la ligne"); break;
+    default: break;
+}
+```
