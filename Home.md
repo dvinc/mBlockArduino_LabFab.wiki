@@ -3,7 +3,8 @@
 ## Installation
 
 Le guide d'installation est présent sur http://learn.makeblock.com/en/learning-arduino-programming/
-En résumé, il faut une version récente d'Arduino, et la bibliothèque mBlock.
+
+En résumé, il faut une version récente d'Arduino (à télécharger sur https://www.arduino.cc/en/Main/Software), et la bibliothèque mBlock (https://github.com/Makeblock-official/Makeblock-Libraries/archive/master.zip).
 
 ## Utilisation
 
