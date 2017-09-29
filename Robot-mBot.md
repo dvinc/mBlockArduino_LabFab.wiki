@@ -36,7 +36,9 @@ Déclarer le télémètre ultrasons (ici, connecté sur le port numéro 4):
 
 Mesurer une distance en centimètres, et stocker le résultat dans la variable ``d``
 
-    float d = sonar.distanceCm();    
+    float d = sonar.distanceCm();
+
+[Documentation de la classe MeUltrasonicSensor](http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_ultrasonic_sensor.html)
 
 ## Capteurs de suivi de ligne
 
@@ -61,3 +63,5 @@ switch(sensorState)
     default: break;
 }
 ```
+
+[Documentation de la classe MeLineFollower](http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_line_follower.html)
