@@ -134,6 +134,8 @@ void loop() {
 }
 ```
 
+[[documentation de la classe MeEncoderOnBoard|http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_encoder_onboard.html]]
+
 ## Capteurs ultrasons et de suivi de ligne
 
 Voir la [[documentation du robot mBot|robot-mbot]]
