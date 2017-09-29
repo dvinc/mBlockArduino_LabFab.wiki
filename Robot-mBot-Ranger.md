@@ -134,7 +134,7 @@ void loop() {
 }
 ```
 
-[[documentation de la classe MeEncoderOnBoard|http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_encoder_onboard.html]]
+[[documentation de la classe MeEncoderOnBoard|http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_encoder_on_board.html]]
 
 ## Capteurs ultrasons et de suivi de ligne
 
