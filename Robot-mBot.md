@@ -28,6 +28,8 @@ Arrêt des moteurs: deux méthodes, équivalentes
 - soit ``moteur1.stop();`` 
 - soit ``moteur1.run(0);``
 
+[Documentation de la classe MeDCMotor](http://learn.makeblock.com/Makeblock-library-for-Arduino/class_me_dc_motor.html)
+
 ## Télémètre ultrasons
 
 Déclarer le télémètre ultrasons (ici, connecté sur le port numéro 4):
