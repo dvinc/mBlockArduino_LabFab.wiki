@@ -35,7 +35,7 @@ On declare le moteur:
 
 La commande pour définir la valeur de PWM du moteur est:
 
-    Encodeur_1.setMotorPwm(valeur);
+    Encoder_1.setMotorPwm(valeur);
 
 ### utilisation des moteurs avec asservissement
 
