@@ -139,3 +139,15 @@ void loop() {
 ## Capteurs ultrasons et de suivi de ligne
 
 Voir la [[documentation du robot mBot|robot-mbot]]
+
+## Capteur de son
+
+Déclaration :
+```
+MeSoundSensor soundsensor(14);
+```
+
+Lire l'intensité sonore :
+```
+soundsensor.strength()
+```
